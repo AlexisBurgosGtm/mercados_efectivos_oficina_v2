@@ -1,0 +1,56 @@
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\bin\Debug\classVpn.dll
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\bin\Debug\classVpn.pdb
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\bin\Debug\classVpn.xml
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.Resources.resources
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.vbproj.GenerateResource.Cache
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.dll
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.xml
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.pdb
+C:\Users\alexi\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.vbprojResolveAssemblyReference.cache
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\bin\Debug\classVpn.dll
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\bin\Debug\classVpn.pdb
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\bin\Debug\classVpn.xml
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.Resources.resources
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.vbproj.GenerateResource.Cache
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.dll
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.xml
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.pdb
+C:\Users\Deiby Vasquez\OneDrive\CODE\MERCADOS EFECTIVOS\MERCADOS EFECTIVOS LOCAL SYSTEM\classVpn\obj\Debug\classVpn.vbprojResolveAssemblyReference.cache
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.dll
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.pdb
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.xml
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.Resources.resources
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbproj.GenerateResource.cache
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbproj.CoreCompileInputs.cache
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.dll
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.xml
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.pdb
+D:\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbproj.AssemblyReference.cache
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.dll
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.pdb
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.xml
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbprojAssemblyReference.cache
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.Resources.resources
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbproj.GenerateResource.cache
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbproj.CoreCompileInputs.cache
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.dll
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.xml
+C:\ALEXIS\PROYECTOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.pdb
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.dll
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.pdb
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\bin\Debug\classVpn.xml
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.Resources.resources
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbproj.GenerateResource.cache
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.vbproj.CoreCompileInputs.cache
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.dll
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.xml
+C:\Users\Lenovo X1\Desktop\MERCADOS EFECTIVOS\MERCADOS OFICINA DEV21\classVpn\obj\Debug\classVpn.pdb
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\bin\Debug\classVpn.dll
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\bin\Debug\classVpn.pdb
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\bin\Debug\classVpn.xml
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\obj\Debug\classVpn.Resources.resources
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\obj\Debug\classVpn.vbproj.GenerateResource.cache
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\obj\Debug\classVpn.vbproj.CoreCompileInputs.cache
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\obj\Debug\classVpn.dll
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\obj\Debug\classVpn.xml
+C:\Users\AlexisBurgos\Documents\GitHub\MercadosEfectivos_ofcina_vbnet\classVpn\obj\Debug\classVpn.pdb

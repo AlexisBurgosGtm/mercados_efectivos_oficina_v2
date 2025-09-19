@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="DS_PEDIDOS_ONLINE" targetNamespace="http://tempuri.org/DS_PEDIDOS_ONLINE.xsd" xmlns:mstns="http://tempuri.org/DS_PEDIDOS_ONLINE.xsd" xmlns="http://tempuri.org/DS_PEDIDOS_ONLINE.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="DS_PEDIDOS_ONLINE" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="DS_PEDIDOS_ONLINE" msprop:Generator_UserDSName="DS_PEDIDOS_ONLINE">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="tblPedidosPendientes" msprop:Generator_TableClassName="tblPedidosPendientesDataTable" msprop:Generator_TableVarName="tabletblPedidosPendientes" msprop:Generator_TablePropName="tblPedidosPendientes" msprop:Generator_RowDeletingName="tblPedidosPendientesRowDeleting" msprop:Generator_RowChangingName="tblPedidosPendientesRowChanging" msprop:Generator_RowEvHandlerName="tblPedidosPendientesRowChangeEventHandler" msprop:Generator_RowDeletedName="tblPedidosPendientesRowDeleted" msprop:Generator_UserTableName="tblPedidosPendientes" msprop:Generator_RowChangedName="tblPedidosPendientesRowChanged" msprop:Generator_RowEvArgName="tblPedidosPendientesRowChangeEvent" msprop:Generator_RowClassName="tblPedidosPendientesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="EMBARQUE" msprop:Generator_ColumnVarNameInTable="columnEMBARQUE" msprop:Generator_ColumnPropNameInRow="EMBARQUE" msprop:Generator_ColumnPropNameInTable="EMBARQUEColumn" msprop:Generator_UserColumnName="EMBARQUE" type="xs:string" minOccurs="0" />
+              <xs:element name="VENDEDOR" msprop:Generator_ColumnVarNameInTable="columnVENDEDOR" msprop:Generator_ColumnPropNameInRow="VENDEDOR" msprop:Generator_ColumnPropNameInTable="VENDEDORColumn" msprop:Generator_UserColumnName="VENDEDOR" type="xs:string" minOccurs="0" />
+              <xs:element name="FECHA" msprop:Generator_ColumnVarNameInTable="columnFECHA" msprop:Generator_ColumnPropNameInRow="FECHA" msprop:Generator_ColumnPropNameInTable="FECHAColumn" msprop:Generator_UserColumnName="FECHA" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="CODDOC" msprop:Generator_ColumnVarNameInTable="columnCODDOC" msprop:Generator_ColumnPropNameInRow="CODDOC" msprop:Generator_ColumnPropNameInTable="CODDOCColumn" msprop:Generator_UserColumnName="CODDOC" type="xs:string" minOccurs="0" />
+              <xs:element name="CORRELATIVO" msprop:Generator_ColumnVarNameInTable="columnCORRELATIVO" msprop:Generator_ColumnPropNameInRow="CORRELATIVO" msprop:Generator_ColumnPropNameInTable="CORRELATIVOColumn" msprop:Generator_UserColumnName="CORRELATIVO" type="xs:string" minOccurs="0" />
+              <xs:element name="TIPO" msprop:Generator_ColumnVarNameInTable="columnTIPO" msprop:Generator_ColumnPropNameInRow="TIPO" msprop:Generator_ColumnPropNameInTable="TIPOColumn" msprop:Generator_UserColumnName="TIPO" type="xs:string" minOccurs="0" />
+              <xs:element name="CLIENTE" msprop:Generator_ColumnVarNameInTable="columnCLIENTE" msprop:Generator_ColumnPropNameInRow="CLIENTE" msprop:Generator_ColumnPropNameInTable="CLIENTEColumn" msprop:Generator_UserColumnName="CLIENTE" type="xs:string" minOccurs="0" />
+              <xs:element name="MUNICIPIO" msprop:Generator_ColumnVarNameInTable="columnMUNICIPIO" msprop:Generator_ColumnPropNameInRow="MUNICIPIO" msprop:Generator_ColumnPropNameInTable="MUNICIPIOColumn" msprop:Generator_UserColumnName="MUNICIPIO" type="xs:string" minOccurs="0" />
+              <xs:element name="DIRECCION" msprop:Generator_ColumnVarNameInTable="columnDIRECCION" msprop:Generator_ColumnPropNameInRow="DIRECCION" msprop:Generator_ColumnPropNameInTable="DIRECCIONColumn" msprop:Generator_UserColumnName="DIRECCION" type="xs:string" minOccurs="0" />
+              <xs:element name="IMPORTE" msprop:Generator_ColumnVarNameInTable="columnIMPORTE" msprop:Generator_ColumnPropNameInRow="IMPORTE" msprop:Generator_ColumnPropNameInTable="IMPORTEColumn" msprop:Generator_UserColumnName="IMPORTE" type="xs:double" minOccurs="0" />
+              <xs:element name="CONF" msprop:Generator_ColumnVarNameInTable="columnCONF" msprop:Generator_ColumnPropNameInRow="CONF" msprop:Generator_ColumnPropNameInTable="CONFColumn" msprop:Generator_UserColumnName="CONF" type="xs:string" minOccurs="0" />
+              <xs:element name="OBS" msprop:Generator_ColumnVarNameInTable="columnOBS" msprop:Generator_ColumnPropNameInRow="OBS" msprop:Generator_ColumnPropNameInTable="OBSColumn" msprop:Generator_UserColumnName="OBS" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

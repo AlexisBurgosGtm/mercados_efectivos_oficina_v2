@@ -1,0 +1,4 @@
+﻿
+Medidas del form principal
+1100; 730
+

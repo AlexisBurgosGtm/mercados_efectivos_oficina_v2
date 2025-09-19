@@ -1,0 +1,3 @@
+﻿Public Class rptEmbarqueCreditoFinalizado
+
+End Class
